@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T04:16:01.342Z",
+  "generatedAt": "2026-11-29T03:17:37.935Z",
   "source": "openrouter-provider-endpoints",
   "providerName": "nebius",
   "modelCount": 20,
@@ -21,10 +21,10 @@
         "promptCostPer1M": 0.3,
         "completionCostPer1M": 1,
         "supportsImplicitCaching": true,
-        "uptimeLast30m": 95,
+        "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 1.5e-7,
         "sourceModelPricingCompletion": 5e-7,
-        "extractedAt": "2026-11-28T04:15:53.810Z"
+        "extractedAt": "2026-11-29T03:17:26.085Z"
       },
       "variants": [
         {
@@ -42,10 +42,10 @@
           "promptCostPer1M": 0.3,
           "completionCostPer1M": 1,
           "supportsImplicitCaching": true,
-          "uptimeLast30m": 95,
+          "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 1.5e-7,
           "sourceModelPricingCompletion": 5e-7,
-          "extractedAt": "2026-11-28T04:15:53.810Z"
+          "extractedAt": "2026-11-29T03:17:26.085Z"
         }
       ]
     },
@@ -66,9 +66,9 @@
         "completionCostPer1M": 10,
         "supportsImplicitCaching": true,
         "uptimeLast30m": 100,
-        "sourceModelPricingPrompt": 2.403e-7,
-        "sourceModelPricingCompletion": 0.0000084023,
-        "extractedAt": "2026-11-28T04:15:53.810Z"
+        "sourceModelPricingPrompt": 2.53e-7,
+        "sourceModelPricingCompletion": 0.0000088,
+        "extractedAt": "2026-11-29T03:17:26.085Z"
       },
       "variants": [
         {
@@ -87,9 +87,9 @@
           "completionCostPer1M": 10,
           "supportsImplicitCaching": true,
           "uptimeLast30m": 100,
-          "sourceModelPricingPrompt": 2.403e-7,
-          "sourceModelPricingCompletion": 0.0000084023,
-          "extractedAt": "2026-11-28T04:15:53.810Z"
+          "sourceModelPricingPrompt": 2.53e-7,
+          "sourceModelPricingCompletion": 0.0000088,
+          "extractedAt": "2026-11-29T03:17:26.085Z"
         }
       ]
     },
@@ -112,7 +112,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 1.5e-7,
         "sourceModelPricingCompletion": 6e-7,
-        "extractedAt": "2026-11-28T04:15:53.810Z"
+        "extractedAt": "2026-11-29T03:17:26.085Z"
       },
       "variants": [
         {
@@ -133,7 +133,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 1.5e-7,
           "sourceModelPricingCompletion": 6e-7,
-          "extractedAt": "2026-11-28T04:15:53.810Z"
+          "extractedAt": "2026-11-29T03:17:26.085Z"
         }
       ]
     },
@@ -156,7 +156,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 1.5e-7,
         "sourceModelPricingCompletion": 6e-7,
-        "extractedAt": "2026-11-28T04:15:53.810Z"
+        "extractedAt": "2026-11-29T03:17:26.085Z"
       },
       "variants": [
         {
@@ -177,7 +177,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 1.5e-7,
           "sourceModelPricingCompletion": 6e-7,
-          "extractedAt": "2026-11-28T04:15:53.810Z"
+          "extractedAt": "2026-11-29T03:17:26.085Z"
         }
       ]
     },
@@ -198,9 +198,9 @@
         "completionCostPer1M": 1,
         "supportsImplicitCaching": true,
         "uptimeLast30m": 100,
-        "sourceModelPricingPrompt": 2.5e-7,
+        "sourceModelPricingPrompt": 3e-7,
         "sourceModelPricingCompletion": 0.000001,
-        "extractedAt": "2026-11-28T04:15:53.810Z"
+        "extractedAt": "2026-11-29T03:17:26.085Z"
       },
       "variants": [
         {
@@ -219,9 +219,9 @@
           "completionCostPer1M": 1,
           "supportsImplicitCaching": true,
           "uptimeLast30m": 100,
-          "sourceModelPricingPrompt": 2.5e-7,
+          "sourceModelPricingPrompt": 3e-7,
           "sourceModelPricingCompletion": 0.000001,
-          "extractedAt": "2026-11-28T04:15:53.810Z"
+          "extractedAt": "2026-11-29T03:17:26.085Z"
         }
       ]
     },
@@ -241,10 +241,10 @@
         "promptCostPer1M": 1.25,
         "completionCostPer1M": 4.25,
         "supportsImplicitCaching": true,
-        "uptimeLast30m": null,
+        "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 0.00000125,
         "sourceModelPricingCompletion": 0.00000425,
-        "extractedAt": "2026-11-28T04:15:53.810Z"
+        "extractedAt": "2026-11-29T03:17:26.085Z"
       },
       "variants": [
         {
@@ -262,10 +262,10 @@
           "promptCostPer1M": 1.25,
           "completionCostPer1M": 4.25,
           "supportsImplicitCaching": true,
-          "uptimeLast30m": null,
+          "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 0.00000125,
           "sourceModelPricingCompletion": 0.00000425,
-          "extractedAt": "2026-11-28T04:15:53.810Z"
+          "extractedAt": "2026-11-29T03:17:26.085Z"
         }
       ]
     },
@@ -285,10 +285,10 @@
         "promptCostPer1M": 0.3,
         "completionCostPer1M": 0.9,
         "supportsImplicitCaching": true,
-        "uptimeLast30m": 100,
+        "uptimeLast30m": null,
         "sourceModelPricingPrompt": 1.5e-7,
         "sourceModelPricingCompletion": 4.5e-7,
-        "extractedAt": "2026-11-28T04:15:53.810Z"
+        "extractedAt": "2026-11-29T03:17:26.085Z"
       },
       "variants": [
         {
@@ -306,10 +306,10 @@
           "promptCostPer1M": 0.3,
           "completionCostPer1M": 0.9,
           "supportsImplicitCaching": true,
-          "uptimeLast30m": 100,
+          "uptimeLast30m": null,
           "sourceModelPricingPrompt": 1.5e-7,
           "sourceModelPricingCompletion": 4.5e-7,
-          "extractedAt": "2026-11-28T04:15:53.810Z"
+          "extractedAt": "2026-11-29T03:17:26.085Z"
         }
       ]
     },
@@ -332,7 +332,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 5.1e-8,
         "sourceModelPricingCompletion": 5.67e-7,
-        "extractedAt": "2026-11-28T04:15:53.810Z"
+        "extractedAt": "2026-11-29T03:17:26.085Z"
       },
       "variants": [
         {
@@ -353,7 +353,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 5.1e-8,
           "sourceModelPricingCompletion": 5.67e-7,
-          "extractedAt": "2026-11-28T04:15:53.810Z"
+          "extractedAt": "2026-11-29T03:17:26.085Z"
         }
       ]
     },
@@ -373,10 +373,10 @@
         "promptCostPer1M": 0.15,
         "completionCostPer1M": 0.5,
         "supportsImplicitCaching": true,
-        "uptimeLast30m": 100,
+        "uptimeLast30m": null,
         "sourceModelPricingPrompt": 1.5e-7,
         "sourceModelPricingCompletion": 5e-7,
-        "extractedAt": "2026-11-28T04:15:53.810Z"
+        "extractedAt": "2026-11-29T03:17:26.085Z"
       },
       "variants": [
         {
@@ -394,10 +394,10 @@
           "promptCostPer1M": 0.15,
           "completionCostPer1M": 0.5,
           "supportsImplicitCaching": true,
-          "uptimeLast30m": 100,
+          "uptimeLast30m": null,
           "sourceModelPricingPrompt": 1.5e-7,
           "sourceModelPricingCompletion": 5e-7,
-          "extractedAt": "2026-11-28T04:15:53.810Z"
+          "extractedAt": "2026-11-29T03:17:26.085Z"
         }
       ]
     },
@@ -420,7 +420,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 6.99e-8,
         "sourceModelPricingCompletion": 0.0000014,
-        "extractedAt": "2026-11-28T04:15:53.810Z"
+        "extractedAt": "2026-11-29T03:17:26.085Z"
       },
       "variants": [
         {
@@ -441,7 +441,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 6.99e-8,
           "sourceModelPricingCompletion": 0.0000014,
-          "extractedAt": "2026-11-28T04:15:53.810Z"
+          "extractedAt": "2026-11-29T03:17:26.085Z"
         }
       ]
     },
@@ -464,7 +464,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 6e-8,
         "sourceModelPricingCompletion": 0.00000196,
-        "extractedAt": "2026-11-28T04:15:53.810Z"
+        "extractedAt": "2026-11-29T03:17:26.085Z"
       },
       "variants": [
         {
@@ -485,7 +485,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 6e-8,
           "sourceModelPricingCompletion": 0.00000196,
-          "extractedAt": "2026-11-28T04:15:53.810Z"
+          "extractedAt": "2026-11-29T03:17:26.085Z"
         }
       ]
     },
@@ -508,7 +508,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 9.99e-8,
         "sourceModelPricingCompletion": 0.000005,
-        "extractedAt": "2026-11-28T04:15:53.810Z"
+        "extractedAt": "2026-11-29T03:17:26.085Z"
       },
       "variants": [
         {
@@ -529,7 +529,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 9.99e-8,
           "sourceModelPricingCompletion": 0.000005,
-          "extractedAt": "2026-11-28T04:15:53.810Z"
+          "extractedAt": "2026-11-29T03:17:26.085Z"
         }
       ]
     },
@@ -551,8 +551,8 @@
         "supportsImplicitCaching": true,
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 4.56e-8,
-        "sourceModelPricingCompletion": 3e-7,
-        "extractedAt": "2026-11-28T04:15:53.810Z"
+        "sourceModelPricingCompletion": 2.7e-7,
+        "extractedAt": "2026-11-29T03:17:26.085Z"
       },
       "variants": [
         {
@@ -572,8 +572,8 @@
           "supportsImplicitCaching": true,
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 4.56e-8,
-          "sourceModelPricingCompletion": 3e-7,
-          "extractedAt": "2026-11-28T04:15:53.810Z"
+          "sourceModelPricingCompletion": 2.7e-7,
+          "extractedAt": "2026-11-29T03:17:26.085Z"
         }
       ]
     },
@@ -596,7 +596,7 @@
         "uptimeLast30m": null,
         "sourceModelPricingPrompt": 1.92e-7,
         "sourceModelPricingCompletion": 0.000016,
-        "extractedAt": "2026-11-28T04:15:53.810Z"
+        "extractedAt": "2026-11-29T03:17:26.085Z"
       },
       "variants": [
         {
@@ -617,7 +617,7 @@
           "uptimeLast30m": null,
           "sourceModelPricingPrompt": 1.92e-7,
           "sourceModelPricingCompletion": 0.000016,
-          "extractedAt": "2026-11-28T04:15:53.810Z"
+          "extractedAt": "2026-11-29T03:17:26.085Z"
         }
       ]
     },
@@ -638,9 +638,9 @@
         "completionCostPer1M": 4.4,
         "supportsImplicitCaching": true,
         "uptimeLast30m": 100,
-        "sourceModelPricingPrompt": 6.2e-7,
-        "sourceModelPricingCompletion": 0.00000242,
-        "extractedAt": "2026-11-28T04:15:53.810Z"
+        "sourceModelPricingPrompt": 7e-9,
+        "sourceModelPricingCompletion": 0.0000068,
+        "extractedAt": "2026-11-29T03:17:26.085Z"
       },
       "variants": [
         {
@@ -659,9 +659,9 @@
           "completionCostPer1M": 4.4,
           "supportsImplicitCaching": true,
           "uptimeLast30m": 100,
-          "sourceModelPricingPrompt": 6.2e-7,
-          "sourceModelPricingCompletion": 0.00000242,
-          "extractedAt": "2026-11-28T04:15:53.810Z"
+          "sourceModelPricingPrompt": 7e-9,
+          "sourceModelPricingCompletion": 0.0000068,
+          "extractedAt": "2026-11-29T03:17:26.085Z"
         }
       ]
     },
@@ -684,7 +684,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 6e-8,
         "sourceModelPricingCompletion": 2.4e-7,
-        "extractedAt": "2026-11-28T04:15:53.810Z"
+        "extractedAt": "2026-11-29T03:17:26.085Z"
       },
       "variants": [
         {
@@ -705,7 +705,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 6e-8,
           "sourceModelPricingCompletion": 2.4e-7,
-          "extractedAt": "2026-11-28T04:15:53.810Z"
+          "extractedAt": "2026-11-29T03:17:26.085Z"
         }
       ]
     },
@@ -728,7 +728,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 0.000001,
         "sourceModelPricingCompletion": 0.000003,
-        "extractedAt": "2026-11-28T04:15:53.810Z"
+        "extractedAt": "2026-11-29T03:17:26.085Z"
       },
       "variants": [
         {
@@ -749,7 +749,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 0.000001,
           "sourceModelPricingCompletion": 0.000003,
-          "extractedAt": "2026-11-28T04:15:53.810Z"
+          "extractedAt": "2026-11-29T03:17:26.085Z"
         }
       ]
     },
@@ -772,7 +772,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 5e-8,
         "sourceModelPricingCompletion": 2.5e-7,
-        "extractedAt": "2026-11-28T04:15:53.810Z"
+        "extractedAt": "2026-11-29T03:17:26.085Z"
       },
       "variants": [
         {
@@ -793,7 +793,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 5e-8,
           "sourceModelPricingCompletion": 2.5e-7,
-          "extractedAt": "2026-11-28T04:15:53.810Z"
+          "extractedAt": "2026-11-29T03:17:26.085Z"
         }
       ]
     },
@@ -813,10 +813,10 @@
         "promptCostPer1M": 0.1,
         "completionCostPer1M": 0.3,
         "supportsImplicitCaching": true,
-        "uptimeLast30m": 93.33333333333333,
+        "uptimeLast30m": 96.66666666666667,
         "sourceModelPricingPrompt": 1e-7,
         "sourceModelPricingCompletion": 3e-7,
-        "extractedAt": "2026-11-28T04:15:53.810Z"
+        "extractedAt": "2026-11-29T03:17:26.085Z"
       },
       "variants": [
         {
@@ -834,10 +834,10 @@
           "promptCostPer1M": 0.1,
           "completionCostPer1M": 0.3,
           "supportsImplicitCaching": true,
-          "uptimeLast30m": 93.33333333333333,
+          "uptimeLast30m": 96.66666666666667,
           "sourceModelPricingPrompt": 1e-7,
           "sourceModelPricingCompletion": 3e-7,
-          "extractedAt": "2026-11-28T04:15:53.810Z"
+          "extractedAt": "2026-11-29T03:17:26.085Z"
         }
       ]
     },
@@ -860,7 +860,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 8e-8,
         "sourceModelPricingCompletion": 1.6e-7,
-        "extractedAt": "2026-11-28T04:15:53.810Z"
+        "extractedAt": "2026-11-29T03:17:26.085Z"
       },
       "variants": [
         {
@@ -881,7 +881,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 8e-8,
           "sourceModelPricingCompletion": 1.6e-7,
-          "extractedAt": "2026-11-28T04:15:53.810Z"
+          "extractedAt": "2026-11-29T03:17:26.085Z"
         }
       ]
     }
