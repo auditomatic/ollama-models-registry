@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T03:17:37.935Z",
+  "generatedAt": "2026-11-30T03:43:19.299Z",
   "source": "openrouter-provider-endpoints",
   "providerName": "mistral",
   "modelCount": 24,
@@ -22,9 +22,9 @@
         "completionCostPer1M": 1.2,
         "supportsImplicitCaching": true,
         "uptimeLast30m": 100,
-        "sourceModelPricingPrompt": 1.5e-7,
-        "sourceModelPricingCompletion": 6e-7,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "sourceModelPricingPrompt": 3e-7,
+        "sourceModelPricingCompletion": 0.0000012,
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -43,9 +43,9 @@
           "completionCostPer1M": 1.2,
           "supportsImplicitCaching": true,
           "uptimeLast30m": 100,
-          "sourceModelPricingPrompt": 1.5e-7,
-          "sourceModelPricingCompletion": 6e-7,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "sourceModelPricingPrompt": 3e-7,
+          "sourceModelPricingCompletion": 0.0000012,
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -68,7 +68,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 7e-7,
         "sourceModelPricingCompletion": 0.0000021,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -89,7 +89,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 7e-7,
           "sourceModelPricingCompletion": 0.0000021,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         },
         {
           "modelId": "mistralai/mistral-large-4-0",
@@ -109,7 +109,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 7e-7,
           "sourceModelPricingCompletion": 0.0000021,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -130,9 +130,9 @@
         "completionCostPer1M": 0.5,
         "supportsImplicitCaching": true,
         "uptimeLast30m": 100,
-        "sourceModelPricingPrompt": 1.5e-7,
-        "sourceModelPricingCompletion": 5e-7,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "sourceModelPricingPrompt": 1.05e-7,
+        "sourceModelPricingCompletion": 3.4e-7,
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -151,9 +151,9 @@
           "completionCostPer1M": 0.5,
           "supportsImplicitCaching": true,
           "uptimeLast30m": 100,
-          "sourceModelPricingPrompt": 1.5e-7,
-          "sourceModelPricingCompletion": 5e-7,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "sourceModelPricingPrompt": 1.05e-7,
+          "sourceModelPricingCompletion": 3.4e-7,
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -176,7 +176,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 6.99e-8,
         "sourceModelPricingCompletion": 0.0000014,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -197,7 +197,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 6.99e-8,
           "sourceModelPricingCompletion": 0.0000014,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         },
         {
           "modelId": "z-ai/glm-5.3",
@@ -217,7 +217,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 6.99e-8,
           "sourceModelPricingCompletion": 0.0000014,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -240,7 +240,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 7e-9,
         "sourceModelPricingCompletion": 0.0000068,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -261,7 +261,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 7e-9,
           "sourceModelPricingCompletion": 0.0000068,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         },
         {
           "modelId": "z-ai/glm-5.2",
@@ -278,10 +278,10 @@
           "promptCostPer1M": 1.54,
           "completionCostPer1M": 4.84,
           "supportsImplicitCaching": true,
-          "uptimeLast30m": null,
+          "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 7e-9,
           "sourceModelPricingCompletion": 0.0000068,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -304,7 +304,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 0.0000015,
         "sourceModelPricingCompletion": 0.0000075,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -325,7 +325,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 0.0000015,
           "sourceModelPricingCompletion": 0.0000075,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         },
         {
           "modelId": "mistralai/mistral-medium-3-5",
@@ -345,7 +345,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 0.0000015,
           "sourceModelPricingCompletion": 0.0000075,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -368,7 +368,7 @@
         "uptimeLast30m": null,
         "sourceModelPricingPrompt": 7.5e-7,
         "sourceModelPricingCompletion": 0.00000375,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -389,7 +389,7 @@
           "uptimeLast30m": null,
           "sourceModelPricingPrompt": 7.5e-7,
           "sourceModelPricingCompletion": 0.00000375,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -412,7 +412,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 1.5e-7,
         "sourceModelPricingCompletion": 6e-7,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -433,7 +433,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 1.5e-7,
           "sourceModelPricingCompletion": 6e-7,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         },
         {
           "modelId": "mistralai/mistral-small-2603",
@@ -453,7 +453,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 1.5e-7,
           "sourceModelPricingCompletion": 6e-7,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         },
         {
           "modelId": "mistralai/mistral-small-2603",
@@ -473,7 +473,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 1.5e-7,
           "sourceModelPricingCompletion": 6e-7,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -496,7 +496,7 @@
         "uptimeLast30m": null,
         "sourceModelPricingPrompt": 7.5e-8,
         "sourceModelPricingCompletion": 3e-7,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -517,7 +517,7 @@
           "uptimeLast30m": null,
           "sourceModelPricingPrompt": 7.5e-8,
           "sourceModelPricingCompletion": 3e-7,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -537,10 +537,10 @@
         "promptCostPer1M": 0.4,
         "completionCostPer1M": 2,
         "supportsImplicitCaching": true,
-        "uptimeLast30m": 100,
+        "uptimeLast30m": null,
         "sourceModelPricingPrompt": 4e-7,
         "sourceModelPricingCompletion": 0.000002,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -558,10 +558,10 @@
           "promptCostPer1M": 0.4,
           "completionCostPer1M": 2,
           "supportsImplicitCaching": true,
-          "uptimeLast30m": 100,
+          "uptimeLast30m": null,
           "sourceModelPricingPrompt": 4e-7,
           "sourceModelPricingCompletion": 0.000002,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -584,7 +584,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 2e-7,
         "sourceModelPricingCompletion": 2e-7,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -605,7 +605,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 2e-7,
           "sourceModelPricingCompletion": 2e-7,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         },
         {
           "modelId": "mistralai/ministral-14b-2512",
@@ -625,7 +625,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 2e-7,
           "sourceModelPricingCompletion": 2e-7,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -648,7 +648,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 1.5e-7,
         "sourceModelPricingCompletion": 1.5e-7,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -669,7 +669,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 1.5e-7,
           "sourceModelPricingCompletion": 1.5e-7,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         },
         {
           "modelId": "mistralai/ministral-8b-2512",
@@ -689,7 +689,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 1.5e-7,
           "sourceModelPricingCompletion": 1.5e-7,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -712,7 +712,7 @@
         "uptimeLast30m": null,
         "sourceModelPricingPrompt": 7.5e-8,
         "sourceModelPricingCompletion": 7.5e-8,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -733,7 +733,7 @@
           "uptimeLast30m": null,
           "sourceModelPricingPrompt": 7.5e-8,
           "sourceModelPricingCompletion": 7.5e-8,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -756,7 +756,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 1e-7,
         "sourceModelPricingCompletion": 1e-7,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -777,7 +777,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 1e-7,
           "sourceModelPricingCompletion": 1e-7,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         },
         {
           "modelId": "mistralai/ministral-3b-2512",
@@ -797,7 +797,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 1e-7,
           "sourceModelPricingCompletion": 1e-7,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -820,7 +820,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 5e-7,
         "sourceModelPricingCompletion": 0.0000015,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -841,7 +841,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 5e-7,
           "sourceModelPricingCompletion": 0.0000015,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         },
         {
           "modelId": "mistralai/mistral-large-2512",
@@ -861,7 +861,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 5e-7,
           "sourceModelPricingCompletion": 0.0000015,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -884,7 +884,7 @@
         "uptimeLast30m": null,
         "sourceModelPricingPrompt": 2.5e-7,
         "sourceModelPricingCompletion": 7.5e-7,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -905,7 +905,7 @@
           "uptimeLast30m": null,
           "sourceModelPricingPrompt": 2.5e-7,
           "sourceModelPricingCompletion": 7.5e-7,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -928,7 +928,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 1e-7,
         "sourceModelPricingCompletion": 3e-7,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -949,7 +949,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 1e-7,
           "sourceModelPricingCompletion": 3e-7,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         },
         {
           "modelId": "mistralai/voxtral-small-24b-2507",
@@ -966,10 +966,10 @@
           "promptCostPer1M": 0.11,
           "completionCostPer1M": 0.33,
           "supportsImplicitCaching": true,
-          "uptimeLast30m": null,
+          "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 1e-7,
           "sourceModelPricingCompletion": 3e-7,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -989,10 +989,10 @@
         "promptCostPer1M": 0.3,
         "completionCostPer1M": 0.9,
         "supportsImplicitCaching": true,
-        "uptimeLast30m": null,
+        "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 3e-7,
         "sourceModelPricingCompletion": 9e-7,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -1010,10 +1010,10 @@
           "promptCostPer1M": 0.3,
           "completionCostPer1M": 0.9,
           "supportsImplicitCaching": true,
-          "uptimeLast30m": null,
+          "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 3e-7,
           "sourceModelPricingCompletion": 9e-7,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -1036,7 +1036,7 @@
         "uptimeLast30m": null,
         "sourceModelPricingPrompt": 1.5e-7,
         "sourceModelPricingCompletion": 4.5e-7,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -1057,7 +1057,7 @@
           "uptimeLast30m": null,
           "sourceModelPricingPrompt": 1.5e-7,
           "sourceModelPricingCompletion": 4.5e-7,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -1077,10 +1077,10 @@
         "promptCostPer1M": 0.2,
         "completionCostPer1M": 0.6,
         "supportsImplicitCaching": true,
-        "uptimeLast30m": 100,
+        "uptimeLast30m": null,
         "sourceModelPricingPrompt": 2e-7,
         "sourceModelPricingCompletion": 6e-7,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -1098,10 +1098,10 @@
           "promptCostPer1M": 0.2,
           "completionCostPer1M": 0.6,
           "supportsImplicitCaching": true,
-          "uptimeLast30m": 100,
+          "uptimeLast30m": null,
           "sourceModelPricingPrompt": 2e-7,
           "sourceModelPricingCompletion": 6e-7,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -1121,10 +1121,10 @@
         "promptCostPer1M": 2,
         "completionCostPer1M": 6,
         "supportsImplicitCaching": true,
-        "uptimeLast30m": 100,
+        "uptimeLast30m": null,
         "sourceModelPricingPrompt": 0.000002,
         "sourceModelPricingCompletion": 0.000006,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -1145,7 +1145,7 @@
           "uptimeLast30m": null,
           "sourceModelPricingPrompt": 0.000002,
           "sourceModelPricingCompletion": 0.000006,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         },
         {
           "modelId": "mistralai/mistral-large-2407",
@@ -1162,10 +1162,10 @@
           "promptCostPer1M": 2,
           "completionCostPer1M": 6,
           "supportsImplicitCaching": true,
-          "uptimeLast30m": 100,
+          "uptimeLast30m": null,
           "sourceModelPricingPrompt": 0.000002,
           "sourceModelPricingCompletion": 0.000006,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         },
         {
           "modelId": "mistralai/mistral-large-2407",
@@ -1185,7 +1185,7 @@
           "uptimeLast30m": null,
           "sourceModelPricingPrompt": 0.000002,
           "sourceModelPricingCompletion": 0.000006,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -1208,7 +1208,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 2.9e-8,
         "sourceModelPricingCompletion": 3e-8,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -1229,7 +1229,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 2.9e-8,
           "sourceModelPricingCompletion": 3e-8,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -1252,7 +1252,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 0.000002,
         "sourceModelPricingCompletion": 0.000006,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -1273,7 +1273,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 0.000002,
           "sourceModelPricingCompletion": 0.000006,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         },
         {
           "modelId": "mistralai/mixtral-8x22b-instruct",
@@ -1293,7 +1293,7 @@
           "uptimeLast30m": null,
           "sourceModelPricingPrompt": 0.000002,
           "sourceModelPricingCompletion": 0.000006,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     },
@@ -1316,7 +1316,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 0.000002,
         "sourceModelPricingCompletion": 0.000006,
-        "extractedAt": "2026-11-29T03:17:26.085Z"
+        "extractedAt": "2026-11-30T03:43:07.666Z"
       },
       "variants": [
         {
@@ -1337,7 +1337,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 0.000002,
           "sourceModelPricingCompletion": 0.000006,
-          "extractedAt": "2026-11-29T03:17:26.085Z"
+          "extractedAt": "2026-11-30T03:43:07.666Z"
         }
       ]
     }
