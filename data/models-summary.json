@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-02T17:50:45.559Z",
-  "totalModels": 272,
-  "totalTags": 7671,
+  "lastUpdated": "2026-12-03T21:49:33.846Z",
+  "totalModels": 276,
+  "totalTags": 7704,
   "categories": [
     "audio",
     "cloud",
@@ -20,13 +20,13 @@
     },
     {
       "name": "nomic-embed-text",
-      "pullCount": "99.9M",
+      "pullCount": "100.1M",
       "description": "A high-performing open embedding model with a large token context window.",
       "tagCount": 3
     },
     {
       "name": "deepseek-r1",
-      "pullCount": "95.6M",
+      "pullCount": "95.7M",
       "description": "DeepSeek-R1 is a family of open reasoning models with performance approaching that of leading models, such as O3 and Gemini 2.5 Pro.",
       "tagCount": 35
     },
@@ -38,13 +38,13 @@
     },
     {
       "name": "qwen2.5",
-      "pullCount": "48.2M",
+      "pullCount": "48.4M",
       "description": "Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support.",
       "tagCount": 133
     },
     {
       "name": "qwen3",
-      "pullCount": "45.4M",
+      "pullCount": "45.6M",
       "description": "Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models.",
       "tagCount": 58
     },
@@ -68,13 +68,13 @@
     },
     {
       "name": "gemma4",
-      "pullCount": "30.3M",
+      "pullCount": "30.4M",
       "description": "Gemma 4 models are designed to deliver frontier-level performance at each size. They are well-suited for reasoning, agentic workflows, coding, and multimodal understanding.",
       "tagCount": 51
     },
     {
       "name": "qwen3.5",
-      "pullCount": "28.2M",
+      "pullCount": "28.3M",
       "description": "Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.",
       "tagCount": 72
     },
@@ -86,7 +86,7 @@
     },
     {
       "name": "qwen2.5-coder",
-      "pullCount": "24.6M",
+      "pullCount": "24.7M",
       "description": "The latest series of Code-Specific Qwen models, with significant improvements in code generation, code reasoning, and code fixing.",
       "tagCount": 199
     },
@@ -98,7 +98,7 @@
     },
     {
       "name": "mxbai-embed-large",
-      "pullCount": "17.6M",
+      "pullCount": "17.7M",
       "description": "State-of-the-art large embedding model from mixedbread.ai",
       "tagCount": 4
     },
