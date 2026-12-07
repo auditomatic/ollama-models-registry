@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T03:30:19.911Z",
+  "lastUpdated": "2026-12-07T03:48:26.672Z",
   "totalModels": 278,
   "totalTags": 7713,
   "categories": [
@@ -20,7 +20,7 @@
     },
     {
       "name": "nomic-embed-text",
-      "pullCount": "100.2M",
+      "pullCount": "100.3M",
       "description": "A high-performing open embedding model with a large token context window.",
       "tagCount": 3
     },
@@ -38,13 +38,13 @@
     },
     {
       "name": "qwen2.5",
-      "pullCount": "48.7M",
+      "pullCount": "48.9M",
       "description": "Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support.",
       "tagCount": 133
     },
     {
       "name": "qwen3",
-      "pullCount": "45.8M",
+      "pullCount": "45.9M",
       "description": "Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models.",
       "tagCount": 58
     },
@@ -56,7 +56,7 @@
     },
     {
       "name": "gemma2",
-      "pullCount": "38.2M",
+      "pullCount": "38.3M",
       "description": "Google Gemma 2 is a high-performing and efficient model available in three sizes: 2B, 9B, and 27B.",
       "tagCount": 94
     },
@@ -74,7 +74,7 @@
     },
     {
       "name": "qwen3.5",
-      "pullCount": "28.5M",
+      "pullCount": "28.6M",
       "description": "Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.",
       "tagCount": 72
     },
@@ -86,7 +86,7 @@
     },
     {
       "name": "qwen2.5-coder",
-      "pullCount": "24.8M",
+      "pullCount": "24.9M",
       "description": "The latest series of Code-Specific Qwen models, with significant improvements in code generation, code reasoning, and code fixing.",
       "tagCount": 199
     },
@@ -98,7 +98,7 @@
     },
     {
       "name": "mxbai-embed-large",
-      "pullCount": "17.7M",
+      "pullCount": "17.8M",
       "description": "State-of-the-art large embedding model from mixedbread.ai",
       "tagCount": 4
     },
@@ -128,7 +128,7 @@
     },
     {
       "name": "bge-m3",
-      "pullCount": "9.2M",
+      "pullCount": "9.3M",
       "description": "BGE-M3 is a new model from BAAI distinguished for its versatility in Multi-Functionality, Multi-Linguality, and Multi-Granularity.",
       "tagCount": 3
     }
