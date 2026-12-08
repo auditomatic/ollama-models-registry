@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T03:48:26.672Z",
+  "lastUpdated": "2026-12-08T07:53:01.680Z",
   "totalModels": 278,
   "totalTags": 7713,
   "categories": [
@@ -20,37 +20,37 @@
     },
     {
       "name": "nomic-embed-text",
-      "pullCount": "100.3M",
+      "pullCount": "100.4M",
       "description": "A high-performing open embedding model with a large token context window.",
       "tagCount": 3
     },
     {
       "name": "deepseek-r1",
-      "pullCount": "95.7M",
+      "pullCount": "95.8M",
       "description": "DeepSeek-R1 is a family of open reasoning models with performance approaching that of leading models, such as O3 and Gemini 2.5 Pro.",
       "tagCount": 35
     },
     {
       "name": "llama3.2",
-      "pullCount": "89.1M",
+      "pullCount": "89.2M",
       "description": "Meta's Llama 3.2 goes small with 1B and 3B models.",
       "tagCount": 63
     },
     {
       "name": "qwen2.5",
-      "pullCount": "48.9M",
+      "pullCount": "49.2M",
       "description": "Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support.",
       "tagCount": 133
     },
     {
       "name": "qwen3",
-      "pullCount": "45.9M",
+      "pullCount": "46.1M",
       "description": "Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models.",
       "tagCount": 58
     },
     {
       "name": "gemma3",
-      "pullCount": "42.4M",
+      "pullCount": "42.5M",
       "description": "The current, most capable model that runs on a single GPU.",
       "tagCount": 29
     },
@@ -68,13 +68,13 @@
     },
     {
       "name": "gemma4",
-      "pullCount": "30.6M",
+      "pullCount": "30.7M",
       "description": "Gemma 4 models are designed to deliver frontier-level performance at each size. They are well-suited for reasoning, agentic workflows, coding, and multimodal understanding.",
       "tagCount": 51
     },
     {
       "name": "qwen3.5",
-      "pullCount": "28.6M",
+      "pullCount": "28.8M",
       "description": "Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.",
       "tagCount": 72
     },
@@ -104,7 +104,7 @@
     },
     {
       "name": "gpt-oss",
-      "pullCount": "16.3M",
+      "pullCount": "16.4M",
       "description": "OpenAI’s open-weight models designed for powerful reasoning, agentic tasks, and versatile developer use cases.",
       "tagCount": 5
     },
@@ -128,7 +128,7 @@
     },
     {
       "name": "bge-m3",
-      "pullCount": "9.3M",
+      "pullCount": "9.4M",
       "description": "BGE-M3 is a new model from BAAI distinguished for its versatility in Multi-Functionality, Multi-Linguality, and Multi-Granularity.",
       "tagCount": 3
     }
