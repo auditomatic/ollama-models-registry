@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:53:09.681Z",
+  "generatedAt": "2026-12-09T07:08:39.515Z",
   "source": "openrouter-provider-endpoints",
   "providerName": "mistral",
   "modelCount": 17,
@@ -24,7 +24,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 2e-8,
         "sourceModelPricingCompletion": 2e-7,
-        "extractedAt": "2026-12-08T07:53:01.818Z"
+        "extractedAt": "2026-12-09T07:08:33.819Z"
       },
       "variants": [
         {
@@ -45,7 +45,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 2e-8,
           "sourceModelPricingCompletion": 2e-7,
-          "extractedAt": "2026-12-08T07:53:01.818Z"
+          "extractedAt": "2026-12-09T07:08:33.819Z"
         }
       ]
     },
@@ -68,7 +68,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 7e-7,
         "sourceModelPricingCompletion": 0.0000021,
-        "extractedAt": "2026-12-08T07:53:01.818Z"
+        "extractedAt": "2026-12-09T07:08:33.819Z"
       },
       "variants": [
         {
@@ -89,7 +89,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 7e-7,
           "sourceModelPricingCompletion": 0.0000021,
-          "extractedAt": "2026-12-08T07:53:01.818Z"
+          "extractedAt": "2026-12-09T07:08:33.819Z"
         }
       ]
     },
@@ -98,9 +98,9 @@
         "modelId": "z-ai/glm-5.3-flash",
         "providerName": "Mistral",
         "endpointName": "Mistral | z-ai/glm-5.3-flash-20260826",
-        "tag": "mistral",
+        "tag": "mistral/fp8",
         "status": 0,
-        "quantization": "unknown",
+        "quantization": "fp8",
         "contextLength": 1048576,
         "maxCompletionTokens": 131072,
         "maxPromptTokens": null,
@@ -110,18 +110,18 @@
         "completionCostPer1M": 0.5,
         "supportsImplicitCaching": true,
         "uptimeLast30m": 100,
-        "sourceModelPricingPrompt": 3.99e-8,
-        "sourceModelPricingCompletion": 7.84e-8,
-        "extractedAt": "2026-12-08T07:53:01.818Z"
+        "sourceModelPricingPrompt": 4.2e-8,
+        "sourceModelPricingCompletion": 1.84e-7,
+        "extractedAt": "2026-12-09T07:08:33.819Z"
       },
       "variants": [
         {
           "modelId": "z-ai/glm-5.3-flash",
           "providerName": "Mistral",
           "endpointName": "Mistral | z-ai/glm-5.3-flash-20260826",
-          "tag": "mistral",
+          "tag": "mistral/fp8",
           "status": 0,
-          "quantization": "unknown",
+          "quantization": "fp8",
           "contextLength": 1048576,
           "maxCompletionTokens": 131072,
           "maxPromptTokens": null,
@@ -131,9 +131,9 @@
           "completionCostPer1M": 0.5,
           "supportsImplicitCaching": true,
           "uptimeLast30m": 100,
-          "sourceModelPricingPrompt": 3.99e-8,
-          "sourceModelPricingCompletion": 7.84e-8,
-          "extractedAt": "2026-12-08T07:53:01.818Z"
+          "sourceModelPricingPrompt": 4.2e-8,
+          "sourceModelPricingCompletion": 1.84e-7,
+          "extractedAt": "2026-12-09T07:08:33.819Z"
         }
       ]
     },
@@ -156,7 +156,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 6.97e-8,
         "sourceModelPricingCompletion": 0.0000014,
-        "extractedAt": "2026-12-08T07:53:01.818Z"
+        "extractedAt": "2026-12-09T07:08:33.819Z"
       },
       "variants": [
         {
@@ -177,7 +177,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 6.97e-8,
           "sourceModelPricingCompletion": 0.0000014,
-          "extractedAt": "2026-12-08T07:53:01.818Z"
+          "extractedAt": "2026-12-09T07:08:33.819Z"
         },
         {
           "modelId": "z-ai/glm-5.3",
@@ -197,7 +197,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 6.97e-8,
           "sourceModelPricingCompletion": 0.0000014,
-          "extractedAt": "2026-12-08T07:53:01.818Z"
+          "extractedAt": "2026-12-09T07:08:33.819Z"
         }
       ]
     },
@@ -220,7 +220,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 0.0000015,
         "sourceModelPricingCompletion": 0.0000075,
-        "extractedAt": "2026-12-08T07:53:01.818Z"
+        "extractedAt": "2026-12-09T07:08:33.819Z"
       },
       "variants": [
         {
@@ -241,7 +241,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 0.0000015,
           "sourceModelPricingCompletion": 0.0000075,
-          "extractedAt": "2026-12-08T07:53:01.818Z"
+          "extractedAt": "2026-12-09T07:08:33.819Z"
         }
       ]
     },
@@ -264,7 +264,7 @@
         "uptimeLast30m": null,
         "sourceModelPricingPrompt": 7.5e-7,
         "sourceModelPricingCompletion": 0.00000375,
-        "extractedAt": "2026-12-08T07:53:01.818Z"
+        "extractedAt": "2026-12-09T07:08:33.819Z"
       },
       "variants": [
         {
@@ -285,7 +285,7 @@
           "uptimeLast30m": null,
           "sourceModelPricingPrompt": 7.5e-7,
           "sourceModelPricingCompletion": 0.00000375,
-          "extractedAt": "2026-12-08T07:53:01.818Z"
+          "extractedAt": "2026-12-09T07:08:33.819Z"
         }
       ]
     },
@@ -308,7 +308,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 1.5e-7,
         "sourceModelPricingCompletion": 6e-7,
-        "extractedAt": "2026-12-08T07:53:01.818Z"
+        "extractedAt": "2026-12-09T07:08:33.819Z"
       },
       "variants": [
         {
@@ -329,7 +329,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 1.5e-7,
           "sourceModelPricingCompletion": 6e-7,
-          "extractedAt": "2026-12-08T07:53:01.818Z"
+          "extractedAt": "2026-12-09T07:08:33.819Z"
         }
       ]
     },
@@ -352,7 +352,7 @@
         "uptimeLast30m": null,
         "sourceModelPricingPrompt": 7.5e-8,
         "sourceModelPricingCompletion": 3e-7,
-        "extractedAt": "2026-12-08T07:53:01.818Z"
+        "extractedAt": "2026-12-09T07:08:33.819Z"
       },
       "variants": [
         {
@@ -373,7 +373,7 @@
           "uptimeLast30m": null,
           "sourceModelPricingPrompt": 7.5e-8,
           "sourceModelPricingCompletion": 3e-7,
-          "extractedAt": "2026-12-08T07:53:01.818Z"
+          "extractedAt": "2026-12-09T07:08:33.819Z"
         }
       ]
     },
@@ -396,7 +396,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 2e-7,
         "sourceModelPricingCompletion": 2e-7,
-        "extractedAt": "2026-12-08T07:53:01.818Z"
+        "extractedAt": "2026-12-09T07:08:33.819Z"
       },
       "variants": [
         {
@@ -417,7 +417,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 2e-7,
           "sourceModelPricingCompletion": 2e-7,
-          "extractedAt": "2026-12-08T07:53:01.818Z"
+          "extractedAt": "2026-12-09T07:08:33.819Z"
         }
       ]
     },
@@ -440,7 +440,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 1.5e-7,
         "sourceModelPricingCompletion": 1.5e-7,
-        "extractedAt": "2026-12-08T07:53:01.818Z"
+        "extractedAt": "2026-12-09T07:08:33.819Z"
       },
       "variants": [
         {
@@ -461,7 +461,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 1.5e-7,
           "sourceModelPricingCompletion": 1.5e-7,
-          "extractedAt": "2026-12-08T07:53:01.818Z"
+          "extractedAt": "2026-12-09T07:08:33.819Z"
         }
       ]
     },
@@ -484,7 +484,7 @@
         "uptimeLast30m": null,
         "sourceModelPricingPrompt": 7.5e-8,
         "sourceModelPricingCompletion": 7.5e-8,
-        "extractedAt": "2026-12-08T07:53:01.818Z"
+        "extractedAt": "2026-12-09T07:08:33.819Z"
       },
       "variants": [
         {
@@ -505,7 +505,7 @@
           "uptimeLast30m": null,
           "sourceModelPricingPrompt": 7.5e-8,
           "sourceModelPricingCompletion": 7.5e-8,
-          "extractedAt": "2026-12-08T07:53:01.818Z"
+          "extractedAt": "2026-12-09T07:08:33.819Z"
         }
       ]
     },
@@ -528,7 +528,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 1e-7,
         "sourceModelPricingCompletion": 1e-7,
-        "extractedAt": "2026-12-08T07:53:01.818Z"
+        "extractedAt": "2026-12-09T07:08:33.819Z"
       },
       "variants": [
         {
@@ -549,7 +549,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 1e-7,
           "sourceModelPricingCompletion": 1e-7,
-          "extractedAt": "2026-12-08T07:53:01.818Z"
+          "extractedAt": "2026-12-09T07:08:33.819Z"
         }
       ]
     },
@@ -572,7 +572,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 5e-7,
         "sourceModelPricingCompletion": 0.0000015,
-        "extractedAt": "2026-12-08T07:53:01.818Z"
+        "extractedAt": "2026-12-09T07:08:33.819Z"
       },
       "variants": [
         {
@@ -593,7 +593,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 5e-7,
           "sourceModelPricingCompletion": 0.0000015,
-          "extractedAt": "2026-12-08T07:53:01.818Z"
+          "extractedAt": "2026-12-09T07:08:33.819Z"
         }
       ]
     },
@@ -616,7 +616,7 @@
         "uptimeLast30m": null,
         "sourceModelPricingPrompt": 2.5e-7,
         "sourceModelPricingCompletion": 7.5e-7,
-        "extractedAt": "2026-12-08T07:53:01.818Z"
+        "extractedAt": "2026-12-09T07:08:33.819Z"
       },
       "variants": [
         {
@@ -637,7 +637,7 @@
           "uptimeLast30m": null,
           "sourceModelPricingPrompt": 2.5e-7,
           "sourceModelPricingCompletion": 7.5e-7,
-          "extractedAt": "2026-12-08T07:53:01.818Z"
+          "extractedAt": "2026-12-09T07:08:33.819Z"
         }
       ]
     },
@@ -660,7 +660,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 1e-7,
         "sourceModelPricingCompletion": 3e-7,
-        "extractedAt": "2026-12-08T07:53:01.818Z"
+        "extractedAt": "2026-12-09T07:08:33.819Z"
       },
       "variants": [
         {
@@ -681,7 +681,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 1e-7,
           "sourceModelPricingCompletion": 3e-7,
-          "extractedAt": "2026-12-08T07:53:01.818Z"
+          "extractedAt": "2026-12-09T07:08:33.819Z"
         }
       ]
     },
@@ -704,7 +704,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 3e-7,
         "sourceModelPricingCompletion": 9e-7,
-        "extractedAt": "2026-12-08T07:53:01.818Z"
+        "extractedAt": "2026-12-09T07:08:33.819Z"
       },
       "variants": [
         {
@@ -725,7 +725,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 3e-7,
           "sourceModelPricingCompletion": 9e-7,
-          "extractedAt": "2026-12-08T07:53:01.818Z"
+          "extractedAt": "2026-12-09T07:08:33.819Z"
         }
       ]
     },
@@ -748,7 +748,7 @@
         "uptimeLast30m": null,
         "sourceModelPricingPrompt": 1.5e-7,
         "sourceModelPricingCompletion": 4.5e-7,
-        "extractedAt": "2026-12-08T07:53:01.818Z"
+        "extractedAt": "2026-12-09T07:08:33.819Z"
       },
       "variants": [
         {
@@ -769,7 +769,7 @@
           "uptimeLast30m": null,
           "sourceModelPricingPrompt": 1.5e-7,
           "sourceModelPricingCompletion": 4.5e-7,
-          "extractedAt": "2026-12-08T07:53:01.818Z"
+          "extractedAt": "2026-12-09T07:08:33.819Z"
         }
       ]
     }
