@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-11T11:47:23.854Z",
+  "lastUpdated": "2026-12-12T11:59:47.445Z",
   "totalModels": 278,
-  "totalTags": 7713,
+  "totalTags": 7716,
   "categories": [
     "audio",
     "cloud",
@@ -20,7 +20,7 @@
     },
     {
       "name": "nomic-embed-text",
-      "pullCount": "100.7M",
+      "pullCount": "100.8M",
       "description": "A high-performing open embedding model with a large token context window.",
       "tagCount": 3
     },
@@ -38,19 +38,19 @@
     },
     {
       "name": "qwen2.5",
-      "pullCount": "49.8M",
+      "pullCount": "50M",
       "description": "Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support.",
       "tagCount": 133
     },
     {
       "name": "qwen3",
-      "pullCount": "46.6M",
+      "pullCount": "46.8M",
       "description": "Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models.",
       "tagCount": 58
     },
     {
       "name": "gemma3",
-      "pullCount": "42.5M",
+      "pullCount": "42.6M",
       "description": "The current, most capable model that runs on a single GPU.",
       "tagCount": 29
     },
@@ -68,13 +68,13 @@
     },
     {
       "name": "gemma4",
-      "pullCount": "31M",
+      "pullCount": "31.1M",
       "description": "Gemma 4 models are designed to deliver frontier-level performance at each size. They are well-suited for reasoning, agentic workflows, coding, and multimodal understanding.",
       "tagCount": 51
     },
     {
       "name": "qwen3.5",
-      "pullCount": "29.2M",
+      "pullCount": "29.3M",
       "description": "Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.",
       "tagCount": 72
     },
@@ -98,7 +98,7 @@
     },
     {
       "name": "mxbai-embed-large",
-      "pullCount": "17.9M",
+      "pullCount": "18M",
       "description": "State-of-the-art large embedding model from mixedbread.ai",
       "tagCount": 4
     },
@@ -116,7 +116,7 @@
     },
     {
       "name": "qwen3-coder",
-      "pullCount": "11.8M",
+      "pullCount": "11.9M",
       "description": "Alibaba's performant long context models for agentic and coding tasks.",
       "tagCount": 9
     },
