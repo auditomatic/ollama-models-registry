@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T09:46:55.554Z",
+  "lastUpdated": "2026-12-14T10:14:30.020Z",
   "totalModels": 278,
   "totalTags": 7716,
   "categories": [
@@ -14,19 +14,19 @@
   "topModels": [
     {
       "name": "llama3.1",
-      "pullCount": "121.8M",
+      "pullCount": "121.9M",
       "description": "Llama 3.1 is a new state-of-the-art model from Meta available in 8B, 70B and 405B parameter sizes.",
       "tagCount": 93
     },
     {
       "name": "nomic-embed-text",
-      "pullCount": "100.8M",
+      "pullCount": "100.9M",
       "description": "A high-performing open embedding model with a large token context window.",
       "tagCount": 3
     },
     {
       "name": "deepseek-r1",
-      "pullCount": "95.9M",
+      "pullCount": "96M",
       "description": "DeepSeek-R1 is a family of open reasoning models with performance approaching that of leading models, such as O3 and Gemini 2.5 Pro.",
       "tagCount": 35
     },
@@ -38,13 +38,13 @@
     },
     {
       "name": "qwen2.5",
-      "pullCount": "50.2M",
+      "pullCount": "50.5M",
       "description": "Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support.",
       "tagCount": 133
     },
     {
       "name": "qwen3",
-      "pullCount": "47M",
+      "pullCount": "47.2M",
       "description": "Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models.",
       "tagCount": 58
     },
@@ -68,13 +68,13 @@
     },
     {
       "name": "gemma4",
-      "pullCount": "31.1M",
+      "pullCount": "31.2M",
       "description": "Gemma 4 models are designed to deliver frontier-level performance at each size. They are well-suited for reasoning, agentic workflows, coding, and multimodal understanding.",
       "tagCount": 51
     },
     {
       "name": "qwen3.5",
-      "pullCount": "29.4M",
+      "pullCount": "29.6M",
       "description": "Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.",
       "tagCount": 72
     },
@@ -86,7 +86,7 @@
     },
     {
       "name": "qwen2.5-coder",
-      "pullCount": "25.1M",
+      "pullCount": "25.2M",
       "description": "The latest series of Code-Specific Qwen models, with significant improvements in code generation, code reasoning, and code fixing.",
       "tagCount": 199
     },
@@ -98,7 +98,7 @@
     },
     {
       "name": "mxbai-embed-large",
-      "pullCount": "18M",
+      "pullCount": "18.1M",
       "description": "State-of-the-art large embedding model from mixedbread.ai",
       "tagCount": 4
     },
@@ -122,7 +122,7 @@
     },
     {
       "name": "glm-ocr",
-      "pullCount": "9.6M",
+      "pullCount": "9.7M",
       "description": "GLM-OCR is a multimodal OCR model for complex document understanding, built on the GLM-V encoder–decoder architecture.",
       "tagCount": 3
     },
