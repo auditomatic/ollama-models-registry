@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T01:34:21.280Z",
+  "lastUpdated": "2026-12-22T03:31:04.324Z",
   "totalModels": 286,
   "totalTags": 7797,
   "categories": [
@@ -20,13 +20,13 @@
     },
     {
       "name": "nomic-embed-text",
-      "pullCount": "101.4M",
+      "pullCount": "101.5M",
       "description": "A high-performing open embedding model with a large token context window.",
       "tagCount": 3
     },
     {
       "name": "deepseek-r1",
-      "pullCount": "96.1M",
+      "pullCount": "96.2M",
       "description": "DeepSeek-R1 is a family of open reasoning models with performance approaching that of leading models, such as O3 and Gemini 2.5 Pro.",
       "tagCount": 35
     },
@@ -38,13 +38,13 @@
     },
     {
       "name": "qwen2.5",
-      "pullCount": "52M",
+      "pullCount": "52.3M",
       "description": "Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support.",
       "tagCount": 133
     },
     {
       "name": "qwen3",
-      "pullCount": "48.4M",
+      "pullCount": "48.7M",
       "description": "Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models.",
       "tagCount": 58
     },
@@ -68,13 +68,13 @@
     },
     {
       "name": "gemma4",
-      "pullCount": "31.8M",
+      "pullCount": "31.9M",
       "description": "Gemma 4 models are designed to deliver frontier-level performance at each size. They are well-suited for reasoning, agentic workflows, coding, and multimodal understanding.",
       "tagCount": 51
     },
     {
       "name": "qwen3.5",
-      "pullCount": "30.6M",
+      "pullCount": "30.8M",
       "description": "Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.",
       "tagCount": 72
     },
@@ -86,7 +86,7 @@
     },
     {
       "name": "qwen2.5-coder",
-      "pullCount": "25.4M",
+      "pullCount": "25.5M",
       "description": "The latest series of Code-Specific Qwen models, with significant improvements in code generation, code reasoning, and code fixing.",
       "tagCount": 199
     },
@@ -122,7 +122,7 @@
     },
     {
       "name": "bge-m3",
-      "pullCount": "9.8M",
+      "pullCount": "9.9M",
       "description": "BGE-M3 is a new model from BAAI distinguished for its versatility in Multi-Functionality, Multi-Linguality, and Multi-Granularity.",
       "tagCount": 3
     },
