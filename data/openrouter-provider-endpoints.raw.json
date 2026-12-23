@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:31:14.371Z",
+  "generatedAt": "2026-12-23T02:56:43.947Z",
   "source": "openrouter-provider-endpoints",
   "settings": {
     "providers": [
@@ -17,7 +17,7 @@
     "scannedModelCount": 488,
     "successfulEndpointRequests": 486,
     "failedEndpointRequests": 2,
-    "extractedEndpointRows": 45
+    "extractedEndpointRows": 41
   },
   "errors": [
     {
@@ -48,7 +48,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 8.4e-8,
       "sourceModelPricingCompletion": 2.4e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "mistralai/mistral-5-flash",
@@ -68,7 +68,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 8.4e-8,
       "sourceModelPricingCompletion": 2.4e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "mistralai/mistral-5-nano",
@@ -88,7 +88,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 4.2e-8,
       "sourceModelPricingCompletion": 1.2e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "mistralai/mistral-5-nano",
@@ -108,7 +108,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 4.2e-8,
       "sourceModelPricingCompletion": 1.2e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "z-ai/glm-5.4",
@@ -128,7 +128,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 0.0000014,
       "sourceModelPricingCompletion": 0.0000044,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "z-ai/glm-5.4",
@@ -148,7 +148,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 0.0000014,
       "sourceModelPricingCompletion": 0.0000044,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "thinkingmachines/inkling-2-small",
@@ -165,10 +165,10 @@
       "promptCostPer1M": 0.3,
       "completionCostPer1M": 1,
       "supportsImplicitCaching": true,
-      "uptimeLast30m": 91.66666666666666,
+      "uptimeLast30m": null,
       "sourceModelPricingPrompt": 1.5e-7,
       "sourceModelPricingCompletion": 5e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "moonshotai/kimi-k3.1-pro",
@@ -188,7 +188,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 2.298e-7,
       "sourceModelPricingCompletion": 0.000008991,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "deepseek/deepseek-v4.1-flash-1017",
@@ -205,10 +205,10 @@
       "promptCostPer1M": 0.24,
       "completionCostPer1M": 0.96,
       "supportsImplicitCaching": true,
-      "uptimeLast30m": 100,
+      "uptimeLast30m": null,
       "sourceModelPricingPrompt": 9.8e-8,
       "sourceModelPricingCompletion": 2.94e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "deepseek/deepseek-v4.1-flash-1017",
@@ -228,7 +228,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 9.8e-8,
       "sourceModelPricingCompletion": 2.94e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "deepseek/deepseek-v4.1-flash-1017",
@@ -248,7 +248,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 9.8e-8,
       "sourceModelPricingCompletion": 2.94e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "reflection/beam-1.0-501b-a23b",
@@ -265,10 +265,10 @@
       "promptCostPer1M": 0.25,
       "completionCostPer1M": 1,
       "supportsImplicitCaching": true,
-      "uptimeLast30m": null,
+      "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 1.25e-7,
       "sourceModelPricingCompletion": 4e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "meta/muse-spark-open",
@@ -288,7 +288,7 @@
       "uptimeLast30m": null,
       "sourceModelPricingPrompt": 0.00000125,
       "sourceModelPricingCompletion": 0.00000425,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "nvidia/nemotron-3.5-super-vl",
@@ -308,7 +308,7 @@
       "uptimeLast30m": null,
       "sourceModelPricingPrompt": 1.5e-7,
       "sourceModelPricingCompletion": 4.7e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "mistralai/mistral-large-4-0",
@@ -328,7 +328,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 7e-7,
       "sourceModelPricingCompletion": 0.0000021,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "z-ai/glm-5.3-flash",
@@ -348,7 +348,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 1.1e-7,
       "sourceModelPricingCompletion": 6e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "z-ai/glm-5.3-flash",
@@ -368,7 +368,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 1.1e-7,
       "sourceModelPricingCompletion": 6e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "z-ai/glm-5.3-flash",
@@ -385,10 +385,10 @@
       "promptCostPer1M": 0.15,
       "completionCostPer1M": 0.5,
       "supportsImplicitCaching": true,
-      "uptimeLast30m": 100,
+      "uptimeLast30m": null,
       "sourceModelPricingPrompt": 1.1e-7,
       "sourceModelPricingCompletion": 6e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "z-ai/glm-5.3",
@@ -405,10 +405,10 @@
       "promptCostPer1M": 1.12,
       "completionCostPer1M": 3.52,
       "supportsImplicitCaching": true,
-      "uptimeLast30m": null,
+      "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 7.74e-8,
       "sourceModelPricingCompletion": 0.000001554,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "z-ai/glm-5.3",
@@ -428,7 +428,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 7.74e-8,
       "sourceModelPricingCompletion": 0.000001554,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "z-ai/glm-5.3",
@@ -445,10 +445,10 @@
       "promptCostPer1M": 1.4,
       "completionCostPer1M": 4.4,
       "supportsImplicitCaching": true,
-      "uptimeLast30m": null,
+      "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 7.74e-8,
       "sourceModelPricingCompletion": 0.000001554,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "z-ai/glm-5.3",
@@ -465,10 +465,10 @@
       "promptCostPer1M": 1.54,
       "completionCostPer1M": 4.84,
       "supportsImplicitCaching": true,
-      "uptimeLast30m": null,
+      "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 7.74e-8,
       "sourceModelPricingCompletion": 0.000001554,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "qwen/qwen3.8-27b",
@@ -488,7 +488,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 6e-8,
       "sourceModelPricingCompletion": 0.00000196,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "deepseek/deepseek-v4-pro-0813",
@@ -508,7 +508,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 0.00000132,
       "sourceModelPricingCompletion": 0.00000396,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "moonshotai/kimi-k3",
@@ -528,27 +528,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 1.92e-7,
       "sourceModelPricingCompletion": 0.0000159,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
-    },
-    {
-      "modelId": "z-ai/glm-5.2",
-      "providerName": "Nebius",
-      "endpointName": "Nebius | z-ai/glm-5.2-20260616",
-      "tag": "nebius/fp4",
-      "status": 0,
-      "quantization": "fp4",
-      "contextLength": 1048576,
-      "maxCompletionTokens": 943718,
-      "maxPromptTokens": null,
-      "promptCostPerToken": 0.0000014,
-      "completionCostPerToken": 0.0000044,
-      "promptCostPer1M": 1.4,
-      "completionCostPer1M": 4.4,
-      "supportsImplicitCaching": true,
-      "uptimeLast30m": 100,
-      "sourceModelPricingPrompt": 6.2e-7,
-      "sourceModelPricingCompletion": 0.00000242,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "mistralai/mistral-medium-3-5",
@@ -568,7 +548,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 0.0000015,
       "sourceModelPricingCompletion": 0.0000075,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "mistralai/mistral-medium-3-5:batch",
@@ -588,7 +568,7 @@
       "uptimeLast30m": null,
       "sourceModelPricingPrompt": 7.5e-7,
       "sourceModelPricingCompletion": 0.00000375,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "mistralai/mistral-small-2603",
@@ -608,7 +588,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 1.5e-7,
       "sourceModelPricingCompletion": 6e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "mistralai/mistral-small-2603:batch",
@@ -628,27 +608,7 @@
       "uptimeLast30m": null,
       "sourceModelPricingPrompt": 7.5e-8,
       "sourceModelPricingCompletion": 3e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
-    },
-    {
-      "modelId": "nvidia/nemotron-3-nano-30b-a3b",
-      "providerName": "Nebius",
-      "endpointName": "Nebius | nvidia/nemotron-3-nano-30b-a3b",
-      "tag": "nebius/fp8",
-      "status": 0,
-      "quantization": "fp8",
-      "contextLength": 262144,
-      "maxCompletionTokens": 235929,
-      "maxPromptTokens": null,
-      "promptCostPerToken": 6e-8,
-      "completionCostPerToken": 2.4e-7,
-      "promptCostPer1M": 0.06,
-      "completionCostPer1M": 0.24,
-      "supportsImplicitCaching": true,
-      "uptimeLast30m": 100,
-      "sourceModelPricingPrompt": 6e-8,
-      "sourceModelPricingCompletion": 2.4e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "mistralai/ministral-14b-2512",
@@ -668,7 +628,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 2e-7,
       "sourceModelPricingCompletion": 2e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "mistralai/ministral-8b-2512",
@@ -688,7 +648,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 1.5e-7,
       "sourceModelPricingCompletion": 1.5e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "mistralai/ministral-8b-2512:batch",
@@ -708,7 +668,7 @@
       "uptimeLast30m": null,
       "sourceModelPricingPrompt": 7.5e-8,
       "sourceModelPricingCompletion": 7.5e-8,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "mistralai/ministral-3b-2512",
@@ -728,7 +688,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 1e-7,
       "sourceModelPricingCompletion": 1e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "mistralai/mistral-large-2512",
@@ -748,7 +708,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 5e-7,
       "sourceModelPricingCompletion": 0.0000015,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "mistralai/mistral-large-2512",
@@ -768,7 +728,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 5e-7,
       "sourceModelPricingCompletion": 0.0000015,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "mistralai/mistral-large-2512:batch",
@@ -788,7 +748,7 @@
       "uptimeLast30m": null,
       "sourceModelPricingPrompt": 2.5e-7,
       "sourceModelPricingCompletion": 7.5e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "mistralai/voxtral-small-24b-2507",
@@ -808,27 +768,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 1e-7,
       "sourceModelPricingCompletion": 3e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
-    },
-    {
-      "modelId": "nousresearch/hermes-4-405b",
-      "providerName": "Nebius",
-      "endpointName": "Nebius | nousresearch/hermes-4-405b",
-      "tag": "nebius/fp8",
-      "status": 0,
-      "quantization": "fp8",
-      "contextLength": 131072,
-      "maxCompletionTokens": 117964,
-      "maxPromptTokens": null,
-      "promptCostPerToken": 0.000001,
-      "completionCostPerToken": 0.000003,
-      "promptCostPer1M": 1,
-      "completionCostPer1M": 3,
-      "supportsImplicitCaching": true,
-      "uptimeLast30m": 100,
-      "sourceModelPricingPrompt": 0.000001,
-      "sourceModelPricingCompletion": 0.000003,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "openai/gpt-oss-120b",
@@ -848,7 +788,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 9e-8,
       "sourceModelPricingCompletion": 3.6e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "mistralai/codestral-2508",
@@ -868,7 +808,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 3e-7,
       "sourceModelPricingCompletion": 9e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "mistralai/codestral-2508:batch",
@@ -888,7 +828,7 @@
       "uptimeLast30m": null,
       "sourceModelPricingPrompt": 1.5e-7,
       "sourceModelPricingCompletion": 4.5e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     },
     {
       "modelId": "qwen/qwen3-30b-a3b-instruct-2507",
@@ -908,27 +848,7 @@
       "uptimeLast30m": 100,
       "sourceModelPricingPrompt": 1e-7,
       "sourceModelPricingCompletion": 3e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
-    },
-    {
-      "modelId": "google/gemma-3-27b-it",
-      "providerName": "Nebius",
-      "endpointName": "Nebius | google/gemma-3-27b-it",
-      "tag": "nebius/fp8",
-      "status": 0,
-      "quantization": "fp8",
-      "contextLength": 110000,
-      "maxCompletionTokens": 99000,
-      "maxPromptTokens": null,
-      "promptCostPerToken": 1e-7,
-      "completionCostPerToken": 3e-7,
-      "promptCostPer1M": 0.1,
-      "completionCostPer1M": 0.3,
-      "supportsImplicitCaching": true,
-      "uptimeLast30m": 100,
-      "sourceModelPricingPrompt": 8e-8,
-      "sourceModelPricingCompletion": 1.6e-7,
-      "extractedAt": "2026-12-22T03:31:04.473Z"
+      "extractedAt": "2026-12-23T02:56:30.413Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T03:31:04.324Z",
+  "lastUpdated": "2026-12-23T02:56:30.280Z",
   "totalModels": 286,
   "totalTags": 7797,
   "categories": [
@@ -32,19 +32,19 @@
     },
     {
       "name": "llama3.2",
-      "pullCount": "90.1M",
+      "pullCount": "90.2M",
       "description": "Meta's Llama 3.2 goes small with 1B and 3B models.",
       "tagCount": 63
     },
     {
       "name": "qwen2.5",
-      "pullCount": "52.3M",
+      "pullCount": "52.5M",
       "description": "Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support.",
       "tagCount": 133
     },
     {
       "name": "qwen3",
-      "pullCount": "48.7M",
+      "pullCount": "48.8M",
       "description": "Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models.",
       "tagCount": 58
     },
@@ -68,13 +68,13 @@
     },
     {
       "name": "gemma4",
-      "pullCount": "31.9M",
+      "pullCount": "32M",
       "description": "Gemma 4 models are designed to deliver frontier-level performance at each size. They are well-suited for reasoning, agentic workflows, coding, and multimodal understanding.",
       "tagCount": 51
     },
     {
       "name": "qwen3.5",
-      "pullCount": "30.8M",
+      "pullCount": "31M",
       "description": "Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.",
       "tagCount": 72
     },
@@ -98,13 +98,13 @@
     },
     {
       "name": "mxbai-embed-large",
-      "pullCount": "18.3M",
+      "pullCount": "18.4M",
       "description": "State-of-the-art large embedding model from mixedbread.ai",
       "tagCount": 4
     },
     {
       "name": "gpt-oss",
-      "pullCount": "16.7M",
+      "pullCount": "16.8M",
       "description": "OpenAI’s open-weight models designed for powerful reasoning, agentic tasks, and versatile developer use cases.",
       "tagCount": 5
     },
@@ -116,7 +116,7 @@
     },
     {
       "name": "qwen3-coder",
-      "pullCount": "12.2M",
+      "pullCount": "12.3M",
       "description": "Alibaba's performant long context models for agentic and coding tasks.",
       "tagCount": 9
     },
@@ -128,7 +128,7 @@
     },
     {
       "name": "glm-ocr",
-      "pullCount": "9.7M",
+      "pullCount": "9.8M",
       "description": "GLM-OCR is a multimodal OCR model for complex document understanding, built on the GLM-V encoder–decoder architecture.",
       "tagCount": 3
     }
