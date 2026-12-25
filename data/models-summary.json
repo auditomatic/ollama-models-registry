@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T02:56:10.789Z",
+  "lastUpdated": "2026-12-25T02:46:43.335Z",
   "totalModels": 286,
   "totalTags": 7797,
   "categories": [
@@ -20,7 +20,7 @@
     },
     {
       "name": "nomic-embed-text",
-      "pullCount": "101.6M",
+      "pullCount": "101.7M",
       "description": "A high-performing open embedding model with a large token context window.",
       "tagCount": 3
     },
@@ -38,13 +38,13 @@
     },
     {
       "name": "qwen2.5",
-      "pullCount": "52.7M",
+      "pullCount": "53M",
       "description": "Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support.",
       "tagCount": 133
     },
     {
       "name": "qwen3",
-      "pullCount": "48.9M",
+      "pullCount": "49.1M",
       "description": "Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models.",
       "tagCount": 58
     },
@@ -62,19 +62,19 @@
     },
     {
       "name": "mistral",
-      "pullCount": "34.5M",
+      "pullCount": "34.6M",
       "description": "The 7B model released by Mistral AI, updated to version 0.3.",
       "tagCount": 84
     },
     {
       "name": "gemma4",
-      "pullCount": "32.1M",
+      "pullCount": "32.2M",
       "description": "Gemma 4 models are designed to deliver frontier-level performance at each size. They are well-suited for reasoning, agentic workflows, coding, and multimodal understanding.",
       "tagCount": 51
     },
     {
       "name": "qwen3.5",
-      "pullCount": "31.2M",
+      "pullCount": "31.5M",
       "description": "Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.",
       "tagCount": 72
     },
@@ -104,13 +104,13 @@
     },
     {
       "name": "gpt-oss",
-      "pullCount": "16.8M",
+      "pullCount": "16.9M",
       "description": "OpenAI’s open-weight models designed for powerful reasoning, agentic tasks, and versatile developer use cases.",
       "tagCount": 5
     },
     {
       "name": "llava",
-      "pullCount": "15.6M",
+      "pullCount": "15.7M",
       "description": "🌋 LLaVA is a novel end-to-end trained large multimodal model that combines a vision encoder and Vicuna for general-purpose visual and language understanding. Updated to version 1.6.",
       "tagCount": 98
     },
@@ -122,7 +122,7 @@
     },
     {
       "name": "bge-m3",
-      "pullCount": "9.9M",
+      "pullCount": "10M",
       "description": "BGE-M3 is a new model from BAAI distinguished for its versatility in Multi-Functionality, Multi-Linguality, and Multi-Granularity.",
       "tagCount": 3
     },
