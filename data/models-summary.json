@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-31T03:05:09.481Z",
-  "totalModels": 286,
-  "totalTags": 7797,
+  "lastUpdated": "2027-01-01T03:15:28.688Z",
+  "totalModels": 287,
+  "totalTags": 7798,
   "categories": [
     "audio",
     "cloud",
@@ -20,13 +20,13 @@
     },
     {
       "name": "nomic-embed-text",
-      "pullCount": "102.3M",
+      "pullCount": "102.4M",
       "description": "A high-performing open embedding model with a large token context window.",
       "tagCount": 3
     },
     {
       "name": "deepseek-r1",
-      "pullCount": "96.4M",
+      "pullCount": "96.5M",
       "description": "DeepSeek-R1 is a family of open reasoning models with performance approaching that of leading models, such as O3 and Gemini 2.5 Pro.",
       "tagCount": 35
     },
@@ -38,19 +38,19 @@
     },
     {
       "name": "qwen2.5",
-      "pullCount": "54.4M",
+      "pullCount": "54.5M",
       "description": "Qwen2.5 models are pretrained on Alibaba's latest large-scale dataset, encompassing up to 18 trillion tokens. The model supports up to 128K tokens and has multilingual support.",
       "tagCount": 133
     },
     {
       "name": "qwen3",
-      "pullCount": "50M",
+      "pullCount": "50.2M",
       "description": "Qwen3 is the latest generation of large language models in Qwen series, offering a comprehensive suite of dense and mixture-of-experts (MoE) models.",
       "tagCount": 58
     },
     {
       "name": "gemma3",
-      "pullCount": "43.1M",
+      "pullCount": "43.2M",
       "description": "The current, most capable model that runs on a single GPU.",
       "tagCount": 29
     },
@@ -68,13 +68,13 @@
     },
     {
       "name": "gemma4",
-      "pullCount": "32.8M",
+      "pullCount": "33M",
       "description": "Gemma 4 models are designed to deliver frontier-level performance at each size. They are well-suited for reasoning, agentic workflows, coding, and multimodal understanding.",
       "tagCount": 51
     },
     {
       "name": "qwen3.5",
-      "pullCount": "32.7M",
+      "pullCount": "32.9M",
       "description": "Qwen 3.5 is a family of open-source multimodal models that delivers exceptional utility and performance.",
       "tagCount": 72
     },
@@ -86,7 +86,7 @@
     },
     {
       "name": "qwen2.5-coder",
-      "pullCount": "25.9M",
+      "pullCount": "26M",
       "description": "The latest series of Code-Specific Qwen models, with significant improvements in code generation, code reasoning, and code fixing.",
       "tagCount": 199
     },
@@ -104,7 +104,7 @@
     },
     {
       "name": "gpt-oss",
-      "pullCount": "17.2M",
+      "pullCount": "17.3M",
       "description": "OpenAI’s open-weight models designed for powerful reasoning, agentic tasks, and versatile developer use cases.",
       "tagCount": 5
     },
@@ -128,7 +128,7 @@
     },
     {
       "name": "qwen3.8",
-      "pullCount": "9.9M",
+      "pullCount": "10M",
       "description": "Qwen3.8 delivers substantial gains across coding, professional work, research, and long-horizon agentic tasks.",
       "tagCount": 13
     }
