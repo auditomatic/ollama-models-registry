@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:15:35.765Z",
+  "generatedAt": "2027-01-02T02:56:37.807Z",
   "source": "openrouter-provider-endpoints",
   "providerName": "mistral",
   "modelCount": 18,
@@ -16,15 +16,15 @@
         "contextLength": 1048576,
         "maxCompletionTokens": 262144,
         "maxPromptTokens": null,
-        "promptCostPerToken": 8.4e-8,
-        "completionCostPerToken": 2.4e-7,
-        "promptCostPer1M": 0.084,
-        "completionCostPer1M": 0.24,
+        "promptCostPerToken": 1.68e-7,
+        "completionCostPerToken": 4.8e-7,
+        "promptCostPer1M": 0.168,
+        "completionCostPer1M": 0.48,
         "supportsImplicitCaching": true,
         "uptimeLast30m": 100,
-        "sourceModelPricingPrompt": 8.4e-8,
-        "sourceModelPricingCompletion": 2.4e-7,
-        "extractedAt": "2027-01-01T03:15:28.823Z"
+        "sourceModelPricingPrompt": 1.68e-7,
+        "sourceModelPricingCompletion": 4.8e-7,
+        "extractedAt": "2027-01-02T02:56:27.370Z"
       },
       "variants": [
         {
@@ -37,15 +37,15 @@
           "contextLength": 1048576,
           "maxCompletionTokens": 262144,
           "maxPromptTokens": null,
-          "promptCostPerToken": 8.4e-8,
-          "completionCostPerToken": 2.4e-7,
-          "promptCostPer1M": 0.084,
-          "completionCostPer1M": 0.24,
+          "promptCostPerToken": 1.68e-7,
+          "completionCostPerToken": 4.8e-7,
+          "promptCostPer1M": 0.168,
+          "completionCostPer1M": 0.48,
           "supportsImplicitCaching": true,
           "uptimeLast30m": 100,
-          "sourceModelPricingPrompt": 8.4e-8,
-          "sourceModelPricingCompletion": 2.4e-7,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "sourceModelPricingPrompt": 1.68e-7,
+          "sourceModelPricingCompletion": 4.8e-7,
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         },
         {
           "modelId": "mistralai/mistral-5-flash",
@@ -63,9 +63,9 @@
           "completionCostPer1M": 0.6,
           "supportsImplicitCaching": true,
           "uptimeLast30m": 100,
-          "sourceModelPricingPrompt": 8.4e-8,
-          "sourceModelPricingCompletion": 2.4e-7,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "sourceModelPricingPrompt": 1.68e-7,
+          "sourceModelPricingCompletion": 4.8e-7,
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         }
       ]
     },
@@ -80,15 +80,15 @@
         "contextLength": 1048576,
         "maxCompletionTokens": 262144,
         "maxPromptTokens": null,
-        "promptCostPerToken": 4.2e-8,
-        "completionCostPerToken": 1.2e-7,
-        "promptCostPer1M": 0.042,
-        "completionCostPer1M": 0.12,
+        "promptCostPerToken": 8.4e-8,
+        "completionCostPerToken": 2.4e-7,
+        "promptCostPer1M": 0.084,
+        "completionCostPer1M": 0.24,
         "supportsImplicitCaching": true,
         "uptimeLast30m": 100,
-        "sourceModelPricingPrompt": 4.2e-8,
-        "sourceModelPricingCompletion": 1.2e-7,
-        "extractedAt": "2027-01-01T03:15:28.823Z"
+        "sourceModelPricingPrompt": 8.4e-8,
+        "sourceModelPricingCompletion": 2.4e-7,
+        "extractedAt": "2027-01-02T02:56:27.370Z"
       },
       "variants": [
         {
@@ -101,15 +101,15 @@
           "contextLength": 1048576,
           "maxCompletionTokens": 262144,
           "maxPromptTokens": null,
-          "promptCostPerToken": 4.2e-8,
-          "completionCostPerToken": 1.2e-7,
-          "promptCostPer1M": 0.042,
-          "completionCostPer1M": 0.12,
+          "promptCostPerToken": 8.4e-8,
+          "completionCostPerToken": 2.4e-7,
+          "promptCostPer1M": 0.084,
+          "completionCostPer1M": 0.24,
           "supportsImplicitCaching": true,
           "uptimeLast30m": 100,
-          "sourceModelPricingPrompt": 4.2e-8,
-          "sourceModelPricingCompletion": 1.2e-7,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "sourceModelPricingPrompt": 8.4e-8,
+          "sourceModelPricingCompletion": 2.4e-7,
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         },
         {
           "modelId": "mistralai/mistral-5-nano",
@@ -127,9 +127,9 @@
           "completionCostPer1M": 0.3,
           "supportsImplicitCaching": true,
           "uptimeLast30m": 100,
-          "sourceModelPricingPrompt": 4.2e-8,
-          "sourceModelPricingCompletion": 1.2e-7,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "sourceModelPricingPrompt": 8.4e-8,
+          "sourceModelPricingCompletion": 2.4e-7,
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         }
       ]
     },
@@ -152,7 +152,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 0.0000014,
         "sourceModelPricingCompletion": 0.0000044,
-        "extractedAt": "2027-01-01T03:15:28.823Z"
+        "extractedAt": "2027-01-02T02:56:27.370Z"
       },
       "variants": [
         {
@@ -173,7 +173,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 0.0000014,
           "sourceModelPricingCompletion": 0.0000044,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         }
       ]
     },
@@ -193,10 +193,10 @@
         "promptCostPer1M": 0.24,
         "completionCostPer1M": 0.96,
         "supportsImplicitCaching": true,
-        "uptimeLast30m": null,
+        "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 4e-8,
         "sourceModelPricingCompletion": 3e-7,
-        "extractedAt": "2027-01-01T03:15:28.823Z"
+        "extractedAt": "2027-01-02T02:56:27.370Z"
       },
       "variants": [
         {
@@ -214,10 +214,10 @@
           "promptCostPer1M": 0.24,
           "completionCostPer1M": 0.96,
           "supportsImplicitCaching": true,
-          "uptimeLast30m": null,
+          "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 4e-8,
           "sourceModelPricingCompletion": 3e-7,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         },
         {
           "modelId": "deepseek/deepseek-v4.1-flash-1017",
@@ -237,7 +237,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 4e-8,
           "sourceModelPricingCompletion": 3e-7,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         }
       ]
     },
@@ -260,7 +260,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 7e-7,
         "sourceModelPricingCompletion": 0.0000021,
-        "extractedAt": "2027-01-01T03:15:28.823Z"
+        "extractedAt": "2027-01-02T02:56:27.370Z"
       },
       "variants": [
         {
@@ -281,7 +281,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 7e-7,
           "sourceModelPricingCompletion": 0.0000021,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         }
       ]
     },
@@ -304,7 +304,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 7.5e-8,
         "sourceModelPricingCompletion": 2.5e-7,
-        "extractedAt": "2027-01-01T03:15:28.823Z"
+        "extractedAt": "2027-01-02T02:56:27.370Z"
       },
       "variants": [
         {
@@ -325,7 +325,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 7.5e-8,
           "sourceModelPricingCompletion": 2.5e-7,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         },
         {
           "modelId": "z-ai/glm-5.3-flash",
@@ -345,7 +345,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 7.5e-8,
           "sourceModelPricingCompletion": 2.5e-7,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         }
       ]
     },
@@ -368,7 +368,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 7.74e-8,
         "sourceModelPricingCompletion": 0.000001554,
-        "extractedAt": "2027-01-01T03:15:28.823Z"
+        "extractedAt": "2027-01-02T02:56:27.370Z"
       },
       "variants": [
         {
@@ -389,7 +389,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 7.74e-8,
           "sourceModelPricingCompletion": 0.000001554,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         },
         {
           "modelId": "z-ai/glm-5.3",
@@ -409,7 +409,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 7.74e-8,
           "sourceModelPricingCompletion": 0.000001554,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         },
         {
           "modelId": "z-ai/glm-5.3",
@@ -426,10 +426,10 @@
           "promptCostPer1M": 1.54,
           "completionCostPer1M": 4.84,
           "supportsImplicitCaching": true,
-          "uptimeLast30m": null,
+          "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 7.74e-8,
           "sourceModelPricingCompletion": 0.000001554,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         }
       ]
     },
@@ -448,11 +448,11 @@
         "completionCostPerToken": 0.0000075,
         "promptCostPer1M": 1.5,
         "completionCostPer1M": 7.5,
-        "supportsImplicitCaching": false,
+        "supportsImplicitCaching": true,
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 0.0000015,
         "sourceModelPricingCompletion": 0.0000075,
-        "extractedAt": "2027-01-01T03:15:28.823Z"
+        "extractedAt": "2027-01-02T02:56:27.370Z"
       },
       "variants": [
         {
@@ -469,11 +469,11 @@
           "completionCostPerToken": 0.0000075,
           "promptCostPer1M": 1.5,
           "completionCostPer1M": 7.5,
-          "supportsImplicitCaching": false,
+          "supportsImplicitCaching": true,
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 0.0000015,
           "sourceModelPricingCompletion": 0.0000075,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         }
       ]
     },
@@ -492,11 +492,11 @@
         "completionCostPerToken": 0.00000375,
         "promptCostPer1M": 0.75,
         "completionCostPer1M": 3.75,
-        "supportsImplicitCaching": false,
+        "supportsImplicitCaching": true,
         "uptimeLast30m": null,
         "sourceModelPricingPrompt": 7.5e-7,
         "sourceModelPricingCompletion": 0.00000375,
-        "extractedAt": "2027-01-01T03:15:28.823Z"
+        "extractedAt": "2027-01-02T02:56:27.370Z"
       },
       "variants": [
         {
@@ -513,11 +513,11 @@
           "completionCostPerToken": 0.00000375,
           "promptCostPer1M": 0.75,
           "completionCostPer1M": 3.75,
-          "supportsImplicitCaching": false,
+          "supportsImplicitCaching": true,
           "uptimeLast30m": null,
           "sourceModelPricingPrompt": 7.5e-7,
           "sourceModelPricingCompletion": 0.00000375,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         }
       ]
     },
@@ -540,7 +540,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 1.5e-7,
         "sourceModelPricingCompletion": 6e-7,
-        "extractedAt": "2027-01-01T03:15:28.823Z"
+        "extractedAt": "2027-01-02T02:56:27.370Z"
       },
       "variants": [
         {
@@ -561,7 +561,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 1.5e-7,
           "sourceModelPricingCompletion": 6e-7,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         }
       ]
     },
@@ -584,7 +584,7 @@
         "uptimeLast30m": null,
         "sourceModelPricingPrompt": 7.5e-8,
         "sourceModelPricingCompletion": 3e-7,
-        "extractedAt": "2027-01-01T03:15:28.823Z"
+        "extractedAt": "2027-01-02T02:56:27.370Z"
       },
       "variants": [
         {
@@ -605,7 +605,7 @@
           "uptimeLast30m": null,
           "sourceModelPricingPrompt": 7.5e-8,
           "sourceModelPricingCompletion": 3e-7,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         }
       ]
     },
@@ -628,7 +628,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 2e-7,
         "sourceModelPricingCompletion": 2e-7,
-        "extractedAt": "2027-01-01T03:15:28.823Z"
+        "extractedAt": "2027-01-02T02:56:27.370Z"
       },
       "variants": [
         {
@@ -649,7 +649,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 2e-7,
           "sourceModelPricingCompletion": 2e-7,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         }
       ]
     },
@@ -672,7 +672,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 1.5e-7,
         "sourceModelPricingCompletion": 1.5e-7,
-        "extractedAt": "2027-01-01T03:15:28.823Z"
+        "extractedAt": "2027-01-02T02:56:27.370Z"
       },
       "variants": [
         {
@@ -693,7 +693,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 1.5e-7,
           "sourceModelPricingCompletion": 1.5e-7,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         }
       ]
     },
@@ -716,7 +716,7 @@
         "uptimeLast30m": null,
         "sourceModelPricingPrompt": 7.5e-8,
         "sourceModelPricingCompletion": 7.5e-8,
-        "extractedAt": "2027-01-01T03:15:28.823Z"
+        "extractedAt": "2027-01-02T02:56:27.370Z"
       },
       "variants": [
         {
@@ -737,7 +737,7 @@
           "uptimeLast30m": null,
           "sourceModelPricingPrompt": 7.5e-8,
           "sourceModelPricingCompletion": 7.5e-8,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         }
       ]
     },
@@ -760,7 +760,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 1e-7,
         "sourceModelPricingCompletion": 1e-7,
-        "extractedAt": "2027-01-01T03:15:28.823Z"
+        "extractedAt": "2027-01-02T02:56:27.370Z"
       },
       "variants": [
         {
@@ -781,7 +781,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 1e-7,
           "sourceModelPricingCompletion": 1e-7,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         }
       ]
     },
@@ -804,7 +804,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 5e-7,
         "sourceModelPricingCompletion": 0.0000015,
-        "extractedAt": "2027-01-01T03:15:28.823Z"
+        "extractedAt": "2027-01-02T02:56:27.370Z"
       },
       "variants": [
         {
@@ -825,7 +825,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 5e-7,
           "sourceModelPricingCompletion": 0.0000015,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         },
         {
           "modelId": "mistralai/mistral-large-2512",
@@ -845,7 +845,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 5e-7,
           "sourceModelPricingCompletion": 0.0000015,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         }
       ]
     },
@@ -868,7 +868,7 @@
         "uptimeLast30m": null,
         "sourceModelPricingPrompt": 2.5e-7,
         "sourceModelPricingCompletion": 7.5e-7,
-        "extractedAt": "2027-01-01T03:15:28.823Z"
+        "extractedAt": "2027-01-02T02:56:27.370Z"
       },
       "variants": [
         {
@@ -889,7 +889,7 @@
           "uptimeLast30m": null,
           "sourceModelPricingPrompt": 2.5e-7,
           "sourceModelPricingCompletion": 7.5e-7,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         }
       ]
     },
@@ -912,7 +912,7 @@
         "uptimeLast30m": 100,
         "sourceModelPricingPrompt": 1e-7,
         "sourceModelPricingCompletion": 3e-7,
-        "extractedAt": "2027-01-01T03:15:28.823Z"
+        "extractedAt": "2027-01-02T02:56:27.370Z"
       },
       "variants": [
         {
@@ -933,7 +933,7 @@
           "uptimeLast30m": 100,
           "sourceModelPricingPrompt": 1e-7,
           "sourceModelPricingCompletion": 3e-7,
-          "extractedAt": "2027-01-01T03:15:28.823Z"
+          "extractedAt": "2027-01-02T02:56:27.370Z"
         }
       ]
     }
